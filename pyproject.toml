@@ -1,0 +1,16 @@
+[project]
+name = "life-simulator"
+version = "0.1.0"
+description = "A life simulation system using FastAPI"
+authors = [
+    {name = "Your Name"}
+]
+dependencies = [
+    "fastapi",
+    "uvicorn",
+    "pydantic"
+]
+
+[build-system]
+requires = ["setuptools"]
+build-backend = "setuptools.build_meta"

@@ -1,0 +1,36 @@
+name: life-decision-simulator
+description: A real-world environment where an agent makes life decisions like work, rest, and study to optimize money, energy, and happiness.
+
+entry_point: main:app
+
+tasks:
+  - name: survive
+    description: Survive for at least 5 days
+    grader: graders:grade_survive
+
+  - name: earn_money
+    description: Earn at least 200 money
+    grader: graders:grade_money
+
+  - name: balance_life
+    description: Maintain balance between money, happiness, and energy
+    grader: graders:grade_balance
+
+actions:
+  type: object
+  properties:
+    type:
+      type: string
+      enum: ["work", "rest", "study"]
+
+observations:
+  type: object
+  properties:
+    energy:
+      type: integer
+    money:
+      type: integer
+    happiness:
+      type: integer
+    day:
+      type: integer
